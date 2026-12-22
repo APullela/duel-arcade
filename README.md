@@ -2,7 +2,7 @@
 
 A cabinet of 14 small browser games for one, two or four players on one keyboard.
 
-**[Open it here](https://apullela.github.io/GoogleDocHost/)**
+**[Open it here](https://apullela.github.io/duel-arcade/)**
 
 ![Duel Arcade screenshot](docs/screenshot.png)
 
